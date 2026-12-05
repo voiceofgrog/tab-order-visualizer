@@ -15,8 +15,8 @@
     "validate": "npm run build && playwright test --config playwright.validation.config.ts"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
     "axe-core": "^4.14.1",
     "dom-accessibility-api": "^0.7.1",
     "esbuild": "^0.28.2",
